@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador de lançamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <main>
+      <section class="simulador">
+        <h1 id="titulo">Lançar o dado</h1>
+
+        <div class="dado-wrap">
+          <div class="dado" id="dado" role="img">1</div>
+        </div>
+        <p class="resultado" id="lancamentos">Pronto para lançar.</p>
+        <button class="botao" id="botao" type="button">Lançar dado</button>
+      </section>
+      <table>
+        <caption>Valores do dado</caption>
+        <thead>
+          <tr>
+            <th scope="col">Valor</th>
+            <th scope="col">Ocorrências</th>  
+            <th scope="col">%</th> 
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td id="lanca_1"></td>
+            <td id="percent_1"></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td id="lanca_2"></td>
+            <td id="percent_2"></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td id="lanca_3"></td>
+            <td id="percent_3"></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td id="lanca_4"></td>
+            <td id="percent_4"></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td id="lanca_5"></td>
+            <td id="percent_5"></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td id="lanca_6"></td>
+            <td id="percent_6"></td>
+          </tr>
+        </tbody>
+      </table>
+      <button class="botao" id="botao2" type="button" onclick="reset()">Reset</button>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
