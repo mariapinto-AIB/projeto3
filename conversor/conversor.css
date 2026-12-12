@@ -1,0 +1,42 @@
+
+
+main {
+  width: 460px;
+  margin: 0 auto;
+  padding: 24px;
+  background: white;
+  text-align: center;
+}
+
+h1,
+#resultado {
+  text-align: center;
+  font-weight: bold;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  display:block;
+  margin: auto;
+}
+
+button {
+  padding: 10px;
+  border: 0;
+  background: #e66c52;
+  color: white;
+}
+
+#resultado {
+  font-weight: bold;
+}

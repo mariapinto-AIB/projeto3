@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: #f3f5f1;
+  color: #24352f;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: min(100%, 560px);
+}
+
+.simulador {
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+}
+
+.dado {
+  display: grid;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 16px;
+  place-items: center;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 3px 12px #24352f1a;
+  font-size: 56px;
+  font-weight: 700;
+}
+
+.resultado {
+  height: 24px;
+  color: #65746d;
+}
+
+.botao {
+  padding: 12px 20px;
+  background: #e66c52;
+  color: #fff;
+  display:block;
+  margin: auto;
+}
+
+.botao:hover {
+  background: #d95d43;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  text-align: center;
+}
+
+caption {
+  padding-bottom: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  border: 1px solid #e3e9e5;
+}
+
+th {
+  background: #e8efeb;
+  color: #24352f;
+  font-weight: 700;
+}
+
+
+
+
