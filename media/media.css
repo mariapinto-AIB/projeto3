@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  padding: 30px;
+  background: #f3f5f1;
+  color: #24352f;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 24px;
+  background: white;
+}
+
+h1 {
+  text-align: center;
+}
+
+
+label {
+  display: grid;
+  gap: 12px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 10px;
+  font: inherit;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: 0;
+  background: #e66c52;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+button[type="reset"] {
+  background: #65746d;
+}
+
+.resultado {
+  text-align: center;
+  font-weight: bold;
+}
+
